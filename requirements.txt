@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers
+opencv-python-headless
+pillow
+pandas
+plotly
+scikit-learn
+safetensors
